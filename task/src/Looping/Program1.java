@@ -1,8 +1,9 @@
 package Looping;
 import java.util.Scanner;
-public class Program1 {
-
-	public static void main(String[] args) {
+public class Program1 
+{
+	public static void main(String[] args) 
+{
 		Scanner sc=new Scanner(System.in);
 		System.out.println("enter value");
 		int n=sc.nextInt();
@@ -11,8 +12,6 @@ public class Program1 {
 		{
 			System.out.print(+i+"\t");
 		}
-
-		
 
 	}
 

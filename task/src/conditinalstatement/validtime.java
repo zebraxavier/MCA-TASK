@@ -2,12 +2,8 @@ package conditinalstatement;
 import java.util.Scanner;
 public class validtime {
 
-	public static void main(String[] args) {
-//		8. Validate Time
-//		   Check if time is valid in HH\:MM format.
-//		   Sample Input: 13:45
-//		   Sample Output: Valid Time
-
+	public static void main(String[] args)
+	{
 Scanner sc=new Scanner(System.in);
 int h,m;
 System.out.println("enter inputs:");

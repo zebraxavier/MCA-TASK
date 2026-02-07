@@ -3,11 +3,8 @@ import java.util.Scanner;
 
 public class days {
 
-	public static void main(String[] args) {
-//		5. Print Day based on input (1-7)
-//		   Map numbers 1-7 to days of the week.
-//		   Sample Input: 3
-//		   Sample Output: Wednesday
+	public static void main(String[] args) 
+	{
  Scanner sc=new Scanner(System.in);
  
  System.out.println("enter input:(1-7)");

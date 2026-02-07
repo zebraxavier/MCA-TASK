@@ -1,13 +1,9 @@
 package conditinalstatement;
 import java.util.Scanner;
-
-public class oddoreven {
-
-	public static void main(String[] args) {
-//		1. Odd or Even
-//		   Check whether the number is odd or even.
-//		   Sample Input: 10
-//		   Sample Output: Even
+public class oddoreven 
+{
+	public static void main(String[] args) 
+	{
  Scanner sc=new Scanner(System.in);
  System.out.println("enter input:");
  int n=sc.nextInt();

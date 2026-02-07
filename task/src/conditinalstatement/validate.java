@@ -2,11 +2,8 @@ package conditinalstatement;
 import java.util.Scanner;
 public class validate {
 
-	public static void main(String[] args) {
-//		7. Validate Date
-//		   Check if the entered date is valid (dd/mm/yyyy).
-//		   Sample Input: 29/02/2020
-//		   Sample Output: Valid Date
+	public static void main(String[] args)
+	{
 Scanner sc=new Scanner(System.in);
 int d,m,y;
 System.out.print("enter inputs:");
@@ -29,8 +26,5 @@ else
 	  System.out.println("Output:"+d+"/"+m+"/"+y);
 	  System.out.println("output:Invalid date");
 }
-
-
 	}
-
 }
